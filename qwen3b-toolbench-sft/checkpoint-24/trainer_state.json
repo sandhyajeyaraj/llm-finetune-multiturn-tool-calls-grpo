@@ -1,0 +1,65 @@
+{
+  "best_global_step": 24,
+  "best_metric": 1.044822096824646,
+  "best_model_checkpoint": "/content/qwen3b-toolbench-sft/checkpoint-24",
+  "epoch": 1.0,
+  "eval_steps": 500,
+  "global_step": 24,
+  "is_hyper_param_search": false,
+  "is_local_process_zero": true,
+  "is_world_process_zero": true,
+  "log_history": [
+    {
+      "entropy": 1.0008799575269223,
+      "epoch": 0.42780748663101603,
+      "grad_norm": 1.1484375,
+      "learning_rate": 0.00018,
+      "loss": 2.427714538574219,
+      "mean_token_accuracy": 0.6121602524071932,
+      "num_tokens": 37567.0,
+      "step": 10
+    },
+    {
+      "entropy": 1.2323057152330876,
+      "epoch": 0.8556149732620321,
+      "grad_norm": 0.421875,
+      "learning_rate": 5.6611626088244194e-05,
+      "loss": 1.2778006553649903,
+      "mean_token_accuracy": 0.7329534269869328,
+      "num_tokens": 76714.0,
+      "step": 20
+    },
+    {
+      "epoch": 1.0,
+      "eval_entropy": 1.0343574313890367,
+      "eval_loss": 1.044822096824646,
+      "eval_mean_token_accuracy": 0.7684900022688366,
+      "eval_num_tokens": 89752.0,
+      "eval_runtime": 32.8532,
+      "eval_samples_per_second": 0.639,
+      "eval_steps_per_second": 0.639,
+      "step": 24
+    }
+  ],
+  "logging_steps": 10,
+  "max_steps": 24,
+  "num_input_tokens_seen": 0,
+  "num_train_epochs": 1,
+  "save_steps": 500,
+  "stateful_callbacks": {
+    "TrainerControl": {
+      "args": {
+        "should_epoch_stop": false,
+        "should_evaluate": false,
+        "should_log": false,
+        "should_save": true,
+        "should_training_stop": true
+      },
+      "attributes": {}
+    }
+  },
+  "total_flos": 1502308759830528.0,
+  "train_batch_size": 1,
+  "trial_name": null,
+  "trial_params": null
+}
